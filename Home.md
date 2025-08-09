@@ -17,19 +17,14 @@ The startup screen displays the main navigation, along with the current version 
 The navigation items, also referred to as menu selections or menu items, as used to run specific actions in the Family Directory Management app. 
 
 #### Home
+
 #### Main Menu
-
-##### Display Directory
-
-##### Display One Family
-
-##### Add Family
-
-##### Edit Family / Family Member(s)
-
-##### Delete Family / Family Member(s)
-
-##### Upcoming Anniversaries
+- Display Directory
+- Display One Family
+- Add Family
+- Edit Family / Family Member(s)
+- Delete Family / Family Member(s)
+- Upcoming Anniversaries
 
 #### Utilities
 
