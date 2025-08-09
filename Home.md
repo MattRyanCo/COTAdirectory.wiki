@@ -18,6 +18,39 @@ The navigation items, also referred to as menu selections or menu items, as used
 
 #### Home
 #### Main Menu
+
+##### Display Directory
+
+##### Display One Family
+
+##### Add Family
+
+##### Edit Family / Family Member(s)
+
+##### Delete Family / Family Member(s)
+
+##### Upcoming Anniversaries
+
 #### Utilities
+
+##### Import CSV Data
+
+##### Export CSV Directory
+
+##### Export CSV Sample
+
+##### Database Details
+
+##### ! Reset Database !
+
 #### Print Options
+
+##### RTF for External Use
+
+##### PDF for Printing
+
 #### Google Connect
+
+##### Google Form Based Family Entry
+
+##### Google Form Sheet
