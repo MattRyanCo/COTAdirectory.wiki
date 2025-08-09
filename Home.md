@@ -52,10 +52,18 @@ Click the 'Submit Family Update' button to save your completed entry. An edit op
 
 - Edit Family / Family Member(s)
 
-This option permits the user to search for and edit a family and any members. Additionally, you may add a family member to an existing family using this option. This feature uses the same search functionality as the 'Display One Family' option, allowing you to enter a Family Name and address informaiton to add specificity to the search. 
+This option permits the user to search for and edit a family and any members. Additionally, you may add a family member to an existing family using this option. This feature uses the same search functionality as the 'Display One Family' option, allowing you to enter a Family Name and address information to add specificity to the search. 
 
 - Delete Family / Family Member(s)
+
+This option permits the user to search for and delete an entire family or individual family members. This feature uses the same search functionality as the 'Display One Family' option, allowing you to enter a Family Name and address information to add specificity to the search. 
+
 - Upcoming Anniversaries
+
+This option displays any upcoming anniversaries. It is geared for usage in the preparation of the weekly service bulletin announcements. 
+<img width="803" height="616" alt="cota-directory-upcoming-anniversaries" src="https://github.com/user-attachments/assets/13b8a784-b3f8-479b-8f2f-dffbce1bc59c" />
+
+The app looks forward 7 days from the next Sunday date, including that Sunday's date, and displays the marriage anniversaries, birthdays and anniversary of baptism known to the app. These values can all be added to existing families using the 'Edit Family' option. 
 
 #### Utilities
 - Import CSV Data
