@@ -20,6 +20,8 @@ The navigation items, also referred to as menu selections or menu items, as used
 
 #### Main Menu
 - Display Directory
+Displays the full member directory quickly to the screen. There are none of the introduction pages and the display is not paginated. This is useful to quickly review the directory for manual searching of information. It has basic formatting in columns, sorted by the last name component of the 'Family Name'.
+
 - Display One Family
 - Add Family
 - Edit Family / Family Member(s)
@@ -27,25 +29,18 @@ The navigation items, also referred to as menu selections or menu items, as used
 - Upcoming Anniversaries
 
 #### Utilities
-
-##### Import CSV Data
-
-##### Export CSV Directory
-
-##### Export CSV Sample
-
-##### Database Details
-
-##### ! Reset Database !
+- Import CSV Data
+- Export CSV Directory
+- Export CSV Sample
+- Database Details
+- ! Reset Database !
 
 #### Print Options
-
-##### RTF for External Use
-
-##### PDF for Printing
+- RTF for External Use
+- PDF for Printing
 
 #### Google Connect
+- Google Form Based Family Entry
+- Google Form Sheet
 
-##### Google Form Based Family Entry
-
-##### Google Form Sheet
+### Data Fields
