@@ -34,6 +34,21 @@ The output display is the same layout as for the 'Display Directory' option.
 If the entered family name is not found an appropriate message is displayed and the user is instructed to try again. 
 
 - Add Family
+
+This option permits the manual addition of a family and any members. The app is limited to 9 total family members for any one given family unit. 
+
+The directory is indexed by 'Family Name'. This is the last name of the primary family member of the family unit. The term primary is used for grouping purposes only and does not signify anything else. A typical family unit in the directory will have a primary and secondary member, aka parents, and multiple family members. The directory assumes that all family members live at the same address. 
+
+The directory does permit different last names for the secondary family member, and any of the additional family members. 
+
+When entering a family into the directory, one family member is required. No other information is required. 
+
+All of the data requested for a family member, other than the first name, is optional. 
+
+Click the 'Add Another Family Member' button to add additional names. 
+
+Click the 'Submit Family Update' button to save your completed entry. An edit option is available to make changes as needed, or to add another member to an existing family. 
+
 - Edit Family / Family Member(s)
 - Delete Family / Family Member(s)
 - Upcoming Anniversaries
