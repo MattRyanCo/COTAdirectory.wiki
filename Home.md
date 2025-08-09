@@ -10,7 +10,7 @@ The directory is located on a sub-domain of mattryan.co, specifically at https:/
 
 ## Instructions
 
-The startup screen displays the main navigation, along with the current version number and a link to the source code for the application. The navigation menu consists of the top-level selections [Home](#### Home), Main Menu, Utilities, Print Options, and Google Connect. Clicking on any of the top-level navigation menu items with the down-arrow indicator, will open a sub-menu of additional options. The Home navigation item will return to this startup screen from any page on the app. 
+The startup screen displays the main navigation, along with the current version number and a link to the source code for the application. The navigation menu consists of the top-level selections [Home](https://github.com/MattRyanCo/COTAdirectory/wiki#home), Main Menu, Utilities, Print Options, and Google Connect. Clicking on any of the top-level navigation menu items with the down-arrow indicator, will open a sub-menu of additional options. The Home navigation item will return to this startup screen from any page on the app. 
 
 ### Navigation Items
 
