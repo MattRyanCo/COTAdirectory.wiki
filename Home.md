@@ -36,6 +36,7 @@ If the entered family name is not found an appropriate message is displayed and 
 - Add Family
 
 This option permits the manual addition of a family and any members. The app is limited to 9 total family members for any one given family unit. 
+<img width="1196" height="867" alt="cota-directory-add-family" src="https://github.com/user-attachments/assets/0fb40f1a-dcaa-486f-b2f4-47747d7a045c" />
 
 The directory is indexed by 'Family Name'. This is the last name of the primary family member of the family unit. The term primary is used for grouping purposes only and does not signify anything else. A typical family unit in the directory will have a primary and secondary member, aka parents, and multiple family members. The directory assumes that all family members live at the same address. 
 
@@ -50,6 +51,9 @@ Click the 'Add Another Family Member' button to add additional names.
 Click the 'Submit Family Update' button to save your completed entry. An edit option is available to make changes as needed, or to add another member to an existing family. 
 
 - Edit Family / Family Member(s)
+
+This option permits the user to search for and edit a family and any members. Additionally, you may add a family member to an existing family using this option. This feature uses the same search functionality as the 'Display One Family' option, allowing you to enter a Family Name and address informaiton to add specificity to the search. 
+
 - Delete Family / Family Member(s)
 - Upcoming Anniversaries
 
