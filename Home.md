@@ -19,10 +19,20 @@ The navigation items, also referred to as menu selections or menu items, as used
 #### Home
 
 #### Main Menu
-- Display Directory
+- Display Directory 
+
 Displays the full member directory quickly to the screen. There are none of the introduction pages and the display is not paginated. This is useful to quickly review the directory for manual searching of information. It has basic formatting in columns, sorted by the last name component of the 'Family Name'.
 
 - Display One Family
+
+This option permits the user to enter a Family Name and have that one family displayed to the screen. The entry form allows for the addition of search data for the address lines. This is useful in the event of multiple entries having the same Family Name. The address fields can then be used to differentiate. 
+
+<img width="1157" height="563" alt="cota-directory-display-family-search" src="https://github.com/user-attachments/assets/a705a691-943c-4a4e-bed5-d40473680386" />
+
+The output display is the same layout as for the 'Display Directory' option. 
+
+If the entered family name is not found an appropriate message is displayed and the user is instructed to try again. 
+
 - Add Family
 - Edit Family / Family Member(s)
 - Delete Family / Family Member(s)
